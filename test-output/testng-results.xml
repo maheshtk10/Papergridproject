@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="31" passed="28" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-28T11:49:03 IST" name="Suite" finished-at="2026-06-28T11:49:59 IST" duration-ms="55186">
+    <groups>
+    </groups>
+    <test started-at="2026-06-28T11:49:03 IST" name="Test" finished-at="2026-06-28T11:49:59 IST" duration-ms="55186">
+      <class name="test.PgridProducttest">
+        <test-method signature="verifyProductName()[pri:14, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:52 IST" name="verifyProductName" finished-at="2026-06-28T11:49:52 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductName -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:52 IST" name="mthd" finished-at="2026-06-28T11:49:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:52 IST" name="mthd" finished-at="2026-06-28T11:49:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCutSizeSelection()[pri:15, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:52 IST" name="verifyCutSizeSelection" finished-at="2026-06-28T11:49:52 IST" duration-ms="329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCutSizeSelection -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:52 IST" name="mthd" finished-at="2026-06-28T11:49:52 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyRulingSelection()[pri:16, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:52 IST" name="verifyRulingSelection" finished-at="2026-06-28T11:49:53 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRulingSelection -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:53 IST" name="mthd" finished-at="2026-06-28T11:49:53 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyQuantityIncrease()[pri:17, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:53 IST" name="verifyQuantityIncrease" finished-at="2026-06-28T11:49:53 IST" duration-ms="140" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [2] but found [1]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [2] but found [1]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at test.PgridProducttest.verifyQuantityIncrease(PgridProducttest.java:48)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuantityIncrease -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:53 IST" name="mthd" finished-at="2026-06-28T11:49:53 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyAddToCart()[pri:18, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:53 IST" name="verifyAddToCart" finished-at="2026-06-28T11:49:53 IST" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:53 IST" name="mthd" finished-at="2026-06-28T11:49:53 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyViewMyCart()[pri:19, instance:test.PgridProducttest@ba2f4ec]" started-at="2026-06-28T11:49:53 IST" name="verifyViewMyCart" finished-at="2026-06-28T11:49:54 IST" duration-ms="1687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyViewMyCart -->
+      </class> <!-- test.PgridProducttest -->
+      <class name="test.PgridChekouttest">
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridChekouttest@55fe41ea]" started-at="2026-06-28T11:49:58 IST" name="mthd" finished-at="2026-06-28T11:49:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyShippingDetails()[pri:28, instance:test.PgridChekouttest@55fe41ea]" started-at="2026-06-28T11:49:58 IST" name="verifyShippingDetails" finished-at="2026-06-28T11:49:58 IST" duration-ms="798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyShippingDetails -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridChekouttest@55fe41ea]" started-at="2026-06-28T11:49:58 IST" name="mthd" finished-at="2026-06-28T11:49:58 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifySameAsShipping()[pri:29, instance:test.PgridChekouttest@55fe41ea]" started-at="2026-06-28T11:49:58 IST" name="verifySameAsShipping" finished-at="2026-06-28T11:49:59 IST" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySameAsShipping -->
+        <test-method signature="verifyPayNowButton()[pri:30, instance:test.PgridChekouttest@55fe41ea]" started-at="2026-06-28T11:49:59 IST" name="verifyPayNowButton" finished-at="2026-06-28T11:49:59 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPayNowButton -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridChekouttest@55fe41ea]" started-at="2026-06-28T11:49:59 IST" name="mthd" finished-at="2026-06-28T11:49:59 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+      </class> <!-- test.PgridChekouttest -->
+      <class name="test.PgridHometest">
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:32 IST" name="mthd" finished-at="2026-06-28T11:49:32 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyLogoDisplayed()[pri:1, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:32 IST" name="verifyLogoDisplayed" finished-at="2026-06-28T11:49:33 IST" duration-ms="72" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogoDisplayed -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="mthd" finished-at="2026-06-28T11:49:33 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyHomeMenuDisplayed()[pri:2, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="verifyHomeMenuDisplayed" finished-at="2026-06-28T11:49:33 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomeMenuDisplayed -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="mthd" finished-at="2026-06-28T11:49:33 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyAboutUsDisplayed()[pri:3, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="verifyAboutUsDisplayed" finished-at="2026-06-28T11:49:33 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAboutUsDisplayed -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="mthd" finished-at="2026-06-28T11:49:33 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCatalogueDisplayed()[pri:4, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="verifyCatalogueDisplayed" finished-at="2026-06-28T11:49:33 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCatalogueDisplayed -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="mthd" finished-at="2026-06-28T11:49:33 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyTrackDisplayed()[pri:5, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="verifyTrackDisplayed" finished-at="2026-06-28T11:49:33 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTrackDisplayed -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="mthd" finished-at="2026-06-28T11:49:33 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyHomeNavigation()[pri:6, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="verifyHomeNavigation" finished-at="2026-06-28T11:49:33 IST" duration-ms="540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomeNavigation -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="mthd" finished-at="2026-06-28T11:49:33 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyAboutUsNavigation()[pri:7, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:33 IST" name="verifyAboutUsNavigation" finished-at="2026-06-28T11:49:34 IST" duration-ms="1241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAboutUsNavigation -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:34 IST" name="mthd" finished-at="2026-06-28T11:49:34 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCatalogueNavigation()[pri:8, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:34 IST" name="verifyCatalogueNavigation" finished-at="2026-06-28T11:49:41 IST" duration-ms="6015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCatalogueNavigation -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:41 IST" name="mthd" finished-at="2026-06-28T11:49:41 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyTrackNavigation()[pri:9, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:41 IST" name="verifyTrackNavigation" finished-at="2026-06-28T11:49:47 IST" duration-ms="6404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTrackNavigation -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:47 IST" name="mthd" finished-at="2026-06-28T11:49:47 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCartIcon()[pri:10, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:47 IST" name="verifyCartIcon" finished-at="2026-06-28T11:49:47 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartIcon -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:47 IST" name="mthd" finished-at="2026-06-28T11:49:47 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCartNavigation()[pri:11, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:47 IST" name="verifyCartNavigation" finished-at="2026-06-28T11:49:51 IST" duration-ms="3626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartNavigation -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:51 IST" name="mthd" finished-at="2026-06-28T11:49:51 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyScroll()[pri:12, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:51 IST" name="verifyScroll" finished-at="2026-06-28T11:49:51 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyScroll -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:51 IST" name="mthd" finished-at="2026-06-28T11:49:51 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clicka4notebook()[pri:13, instance:test.PgridHometest@49438269]" started-at="2026-06-28T11:49:51 IST" name="clicka4notebook" finished-at="2026-06-28T11:49:52 IST" duration-ms="1226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clicka4notebook -->
+      </class> <!-- test.PgridHometest -->
+      <class name="test.PgridCarttest">
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:54 IST" name="mthd" finished-at="2026-06-28T11:49:54 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyProductName()[pri:20, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:54 IST" name="verifyProductName" finished-at="2026-06-28T11:49:54 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductName -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:54 IST" name="mthd" finished-at="2026-06-28T11:49:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyProductPrice()[pri:21, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="verifyProductPrice" finished-at="2026-06-28T11:49:55 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPrice -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="mthd" finished-at="2026-06-28T11:49:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyProductSize()[pri:22, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="verifyProductSize" finished-at="2026-06-28T11:49:55 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductSize -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="mthd" finished-at="2026-06-28T11:49:55 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyProductPages()[pri:23, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="verifyProductPages" finished-at="2026-06-28T11:49:55 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPages -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="mthd" finished-at="2026-06-28T11:49:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyUnruled()[pri:24, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="verifyUnruled" finished-at="2026-06-28T11:49:55 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUnruled -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="mthd" finished-at="2026-06-28T11:49:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyQuantity()[pri:25, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="verifyQuantity" finished-at="2026-06-28T11:49:55 IST" duration-ms="22" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [2] but found [1]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [2] but found [1]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at test.PgridCarttest.verifyQuantity(PgridCarttest.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuantity -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="mthd" finished-at="2026-06-28T11:49:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyTotalPrice()[pri:26, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="verifyTotalPrice" finished-at="2026-06-28T11:49:55 IST" duration-ms="27" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Rs. 440.00] but found []]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Rs. 440.00] but found []
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at test.PgridCarttest.verifyTotalPrice(PgridCarttest.java:60)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTotalPrice -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="mthd" finished-at="2026-06-28T11:49:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCheckoutButton()[pri:27, instance:test.PgridCarttest@1c1bbc4e]" started-at="2026-06-28T11:49:55 IST" name="verifyCheckoutButton" finished-at="2026-06-28T11:49:58 IST" duration-ms="2866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutButton -->
+      </class> <!-- test.PgridCarttest -->
+      <class name="test.PgridLogintest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.PgridLogintest@26794848]" started-at="2026-06-28T11:49:03 IST" name="setup" finished-at="2026-06-28T11:49:06 IST" duration-ms="2385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.PgridLogintest@26794848]" started-at="2026-06-28T11:49:06 IST" name="mthd" finished-at="2026-06-28T11:49:06 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyLoginPageNavigation()[pri:0, instance:test.PgridLogintest@26794848]" started-at="2026-06-28T11:49:06 IST" name="verifyLoginPageNavigation" finished-at="2026-06-28T11:49:32 IST" duration-ms="26607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPageNavigation -->
+      </class> <!-- test.PgridLogintest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

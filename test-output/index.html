@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-failed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>C:\Users\MAHESH TK\eclipse-workspace\Papergrid\pgd.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">31 methods, 3 failed,   28 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyQuantity">verifyQuantity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridProducttest" class="method navigator-link" hash-for-method="verifyQuantityIncrease">verifyQuantityIncrease</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyTotalPrice">verifyTotalPrice</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="clicka4notebook">clicka4notebook</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyAboutUsDisplayed">verifyAboutUsDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyAboutUsNavigation">verifyAboutUsNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridProducttest" class="method navigator-link" hash-for-method="verifyAddToCart">verifyAddToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyCartIcon">verifyCartIcon</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyCartNavigation">verifyCartNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyCatalogueDisplayed">verifyCatalogueDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyCatalogueNavigation">verifyCatalogueNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyCheckoutButton">verifyCheckoutButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridProducttest" class="method navigator-link" hash-for-method="verifyCutSizeSelection">verifyCutSizeSelection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyHomeMenuDisplayed">verifyHomeMenuDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyHomeNavigation">verifyHomeNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridLogintest" class="method navigator-link" hash-for-method="verifyLoginPageNavigation">verifyLoginPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyLogoDisplayed">verifyLogoDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridChekouttest" class="method navigator-link" hash-for-method="verifyPayNowButton">verifyPayNowButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridProducttest" class="method navigator-link" hash-for-method="verifyProductName">verifyProductName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyProductName">verifyProductName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyProductPages">verifyProductPages</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyProductPrice">verifyProductPrice</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyProductSize">verifyProductSize</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridProducttest" class="method navigator-link" hash-for-method="verifyRulingSelection">verifyRulingSelection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridChekouttest" class="method navigator-link" hash-for-method="verifySameAsShipping">verifySameAsShipping</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyScroll">verifyScroll</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridChekouttest" class="method navigator-link" hash-for-method="verifyShippingDetails">verifyShippingDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyTrackDisplayed">verifyTrackDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridHometest" class="method navigator-link" hash-for-method="verifyTrackNavigation">verifyTrackNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridCarttest" class="method navigator-link" hash-for-method="verifyUnruled">verifyUnruled</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.PgridProducttest" class="method navigator-link" hash-for-method="verifyViewMyCart">verifyViewMyCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.PgridCarttest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyQuantity">
+                  </a> <!-- verifyQuantity -->
+                  <span class="method-name">verifyQuantity</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [2] but found [1]
+	at test.PgridCarttest.verifyQuantity(PgridCarttest.java:50)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTotalPrice">
+                  </a> <!-- verifyTotalPrice -->
+                  <span class="method-name">verifyTotalPrice</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [Rs. 440.00] but found []
+	at test.PgridCarttest.verifyTotalPrice(PgridCarttest.java:60)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.PgridProducttest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyQuantityIncrease">
+                  </a> <!-- verifyQuantityIncrease -->
+                  <span class="method-name">verifyQuantityIncrease</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [2] but found [1]
+	at test.PgridProducttest.verifyQuantityIncrease(PgridProducttest.java:48)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.PgridCarttest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCheckoutButton">
+                  </a> <!-- verifyCheckoutButton -->
+                  <span class="method-name">verifyCheckoutButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductName">
+                  </a> <!-- verifyProductName -->
+                  <span class="method-name">verifyProductName</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductPages">
+                  </a> <!-- verifyProductPages -->
+                  <span class="method-name">verifyProductPages</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductPrice">
+                  </a> <!-- verifyProductPrice -->
+                  <span class="method-name">verifyProductPrice</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductSize">
+                  </a> <!-- verifyProductSize -->
+                  <span class="method-name">verifyProductSize</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUnruled">
+                  </a> <!-- verifyUnruled -->
+                  <span class="method-name">verifyUnruled</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.PgridChekouttest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPayNowButton">
+                  </a> <!-- verifyPayNowButton -->
+                  <span class="method-name">verifyPayNowButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySameAsShipping">
+                  </a> <!-- verifySameAsShipping -->
+                  <span class="method-name">verifySameAsShipping</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyShippingDetails">
+                  </a> <!-- verifyShippingDetails -->
+                  <span class="method-name">verifyShippingDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.PgridHometest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="clicka4notebook">
+                  </a> <!-- clicka4notebook -->
+                  <span class="method-name">clicka4notebook</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAboutUsDisplayed">
+                  </a> <!-- verifyAboutUsDisplayed -->
+                  <span class="method-name">verifyAboutUsDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAboutUsNavigation">
+                  </a> <!-- verifyAboutUsNavigation -->
+                  <span class="method-name">verifyAboutUsNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartIcon">
+                  </a> <!-- verifyCartIcon -->
+                  <span class="method-name">verifyCartIcon</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartNavigation">
+                  </a> <!-- verifyCartNavigation -->
+                  <span class="method-name">verifyCartNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCatalogueDisplayed">
+                  </a> <!-- verifyCatalogueDisplayed -->
+                  <span class="method-name">verifyCatalogueDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCatalogueNavigation">
+                  </a> <!-- verifyCatalogueNavigation -->
+                  <span class="method-name">verifyCatalogueNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomeMenuDisplayed">
+                  </a> <!-- verifyHomeMenuDisplayed -->
+                  <span class="method-name">verifyHomeMenuDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomeNavigation">
+                  </a> <!-- verifyHomeNavigation -->
+                  <span class="method-name">verifyHomeNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLogoDisplayed">
+                  </a> <!-- verifyLogoDisplayed -->
+                  <span class="method-name">verifyLogoDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyScroll">
+                  </a> <!-- verifyScroll -->
+                  <span class="method-name">verifyScroll</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTrackDisplayed">
+                  </a> <!-- verifyTrackDisplayed -->
+                  <span class="method-name">verifyTrackDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTrackNavigation">
+                  </a> <!-- verifyTrackNavigation -->
+                  <span class="method-name">verifyTrackNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.PgridProducttest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddToCart">
+                  </a> <!-- verifyAddToCart -->
+                  <span class="method-name">verifyAddToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCutSizeSelection">
+                  </a> <!-- verifyCutSizeSelection -->
+                  <span class="method-name">verifyCutSizeSelection</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductName">
+                  </a> <!-- verifyProductName -->
+                  <span class="method-name">verifyProductName</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyRulingSelection">
+                  </a> <!-- verifyRulingSelection -->
+                  <span class="method-name">verifyRulingSelection</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyViewMyCart">
+                  </a> <!-- verifyViewMyCart -->
+                  <span class="method-name">verifyViewMyCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.PgridLogintest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginPageNavigation">
+                  </a> <!-- verifyLoginPageNavigation -->
+                  <span class="method-name">verifyLoginPageNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\MAHESH TK\eclipse-workspace\Papergrid\pgd.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.PgridLogintest&quot;/&gt;
+      &lt;class name=&quot;test.PgridHometest&quot;/&gt;
+      &lt;class name=&quot;test.PgridProducttest&quot;/&gt;
+      &lt;class name=&quot;test.PgridCarttest&quot;/&gt;
+      &lt;class name=&quot;test.PgridChekouttest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (5 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(31);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyLoginPageNavigation')
+data.setCell(0, 2, 'test.PgridLogintest')
+data.setCell(0, 3, 26607);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyTrackNavigation')
+data.setCell(1, 2, 'test.PgridHometest')
+data.setCell(1, 3, 6404);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyCatalogueNavigation')
+data.setCell(2, 2, 'test.PgridHometest')
+data.setCell(2, 3, 6015);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyCartNavigation')
+data.setCell(3, 2, 'test.PgridHometest')
+data.setCell(3, 3, 3626);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyCheckoutButton')
+data.setCell(4, 2, 'test.PgridCarttest')
+data.setCell(4, 3, 2866);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyViewMyCart')
+data.setCell(5, 2, 'test.PgridProducttest')
+data.setCell(5, 3, 1687);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyAboutUsNavigation')
+data.setCell(6, 2, 'test.PgridHometest')
+data.setCell(6, 3, 1241);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'clicka4notebook')
+data.setCell(7, 2, 'test.PgridHometest')
+data.setCell(7, 3, 1226);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyShippingDetails')
+data.setCell(8, 2, 'test.PgridChekouttest')
+data.setCell(8, 3, 798);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyHomeNavigation')
+data.setCell(9, 2, 'test.PgridHometest')
+data.setCell(9, 3, 540);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyCutSizeSelection')
+data.setCell(10, 2, 'test.PgridProducttest')
+data.setCell(10, 3, 329);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyRulingSelection')
+data.setCell(11, 2, 'test.PgridProducttest')
+data.setCell(11, 3, 307);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifySameAsShipping')
+data.setCell(12, 2, 'test.PgridChekouttest')
+data.setCell(12, 3, 228);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyQuantityIncrease')
+data.setCell(13, 2, 'test.PgridProducttest')
+data.setCell(13, 3, 140);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyAddToCart')
+data.setCell(14, 2, 'test.PgridProducttest')
+data.setCell(14, 3, 106);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyLogoDisplayed')
+data.setCell(15, 2, 'test.PgridHometest')
+data.setCell(15, 3, 72);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyProductName')
+data.setCell(16, 2, 'test.PgridProducttest')
+data.setCell(16, 3, 32);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'verifyHomeMenuDisplayed')
+data.setCell(17, 2, 'test.PgridHometest')
+data.setCell(17, 3, 31);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'verifyCartIcon')
+data.setCell(18, 2, 'test.PgridHometest')
+data.setCell(18, 3, 29);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyTrackDisplayed')
+data.setCell(19, 2, 'test.PgridHometest')
+data.setCell(19, 3, 29);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'verifyPayNowButton')
+data.setCell(20, 2, 'test.PgridChekouttest')
+data.setCell(20, 3, 28);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'verifyAboutUsDisplayed')
+data.setCell(21, 2, 'test.PgridHometest')
+data.setCell(21, 3, 27);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'verifyTotalPrice')
+data.setCell(22, 2, 'test.PgridCarttest')
+data.setCell(22, 3, 27);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'verifyCatalogueDisplayed')
+data.setCell(23, 2, 'test.PgridHometest')
+data.setCell(23, 3, 24);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'verifyUnruled')
+data.setCell(24, 2, 'test.PgridCarttest')
+data.setCell(24, 3, 24);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'verifyProductSize')
+data.setCell(25, 2, 'test.PgridCarttest')
+data.setCell(25, 3, 23);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'verifyScroll')
+data.setCell(26, 2, 'test.PgridHometest')
+data.setCell(26, 3, 22);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'verifyProductPages')
+data.setCell(27, 2, 'test.PgridCarttest')
+data.setCell(27, 3, 22);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'verifyQuantity')
+data.setCell(28, 2, 'test.PgridCarttest')
+data.setCell(28, 3, 22);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'verifyProductName')
+data.setCell(29, 2, 'test.PgridCarttest')
+data.setCell(29, 3, 21);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'verifyProductPrice')
+data.setCell(30, 2, 'test.PgridCarttest')
+data.setCell(30, 3, 19);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 52 seconds</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">4 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">test.PgridCarttest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">test.PgridChekouttest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">test.PgridHometest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">test.PgridProducttest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.PgridLogintest</div> <!-- chronological-class-name -->
+              <div class="configuration-test before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-test before -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">2421 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLoginPageNavigation</span>
+                <span class="method-start">2454 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.PgridHometest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">29069 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLogoDisplayed</span>
+                <span class="method-start">29071 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">29146 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomeMenuDisplayed</span>
+                <span class="method-start">29149 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">29182 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAboutUsDisplayed</span>
+                <span class="method-start">29187 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">29217 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCatalogueDisplayed</span>
+                <span class="method-start">29220 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">29246 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyTrackDisplayed</span>
+                <span class="method-start">29249 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">29280 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomeNavigation</span>
+                <span class="method-start">29283 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">29825 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAboutUsNavigation</span>
+                <span class="method-start">29827 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">31069 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCatalogueNavigation</span>
+                <span class="method-start">31074 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">37094 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyTrackNavigation</span>
+                <span class="method-start">37096 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">43504 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCartIcon</span>
+                <span class="method-start">43506 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">43536 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCartNavigation</span>
+                <span class="method-start">43539 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">47167 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyScroll</span>
+                <span class="method-start">47169 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">47193 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">clicka4notebook</span>
+                <span class="method-start">47196 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.PgridProducttest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyProductName</span>
+                <span class="method-start">48422 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">48422 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">48456 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCutSizeSelection</span>
+                <span class="method-start">48458 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">48789 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyRulingSelection</span>
+                <span class="method-start">48792 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">49101 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyQuantityIncrease</span>
+                <span class="method-start">49103 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">49248 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAddToCart</span>
+                <span class="method-start">49250 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">49358 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyViewMyCart</span>
+                <span class="method-start">49362 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.PgridCarttest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51051 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductName</span>
+                <span class="method-start">51053 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51076 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductPrice</span>
+                <span class="method-start">51078 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51100 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductSize</span>
+                <span class="method-start">51102 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51127 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductPages</span>
+                <span class="method-start">51130 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51153 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUnruled</span>
+                <span class="method-start">51154 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51180 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyQuantity</span>
+                <span class="method-start">51182 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51208 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyTotalPrice</span>
+                <span class="method-start">51209 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">51240 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCheckoutButton</span>
+                <span class="method-start">51242 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.PgridChekouttest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">54111 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyShippingDetails</span>
+                <span class="method-start">54113 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">54920 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySameAsShipping</span>
+                <span class="method-start">54923 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">mthd</span>
+                <span class="method-start">55151 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyPayNowButton</span>
+                <span class="method-start">55151 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
